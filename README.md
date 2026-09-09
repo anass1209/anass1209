@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Anass El-achham</h1>
-<h3 align="center">AI Master's Student | Specializing in Deep Learning, Generative AI & LLMs</h3>
+<h3 align="center">AI Engineer at R&amp;S TELECOM | LLMs, RAG &amp; Workflow Automation</h3>
 
 <div align="center">
     <a href="https://github.com/anass1209/anass1209/stargazers">
@@ -14,7 +14,7 @@
         <img src="https://img.shields.io/badge/GitHub-Profile-black?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile" style="max-width: 100%; height: auto;"></a>
     <a href="https://www.linkedin.com/in/anass-el-achham/" target="_blank" rel="noopener noreferrer">
         <img src="https://img.shields.io/badge/-anass--el--achham-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/anass-el-achham/" alt="LinkedIn: anass-el-achham" style="max-width: 100%; height: auto;"></a>
-    <a href="https://anass1209.github.io/" target="_blank" rel="noopener noreferrer">
+    <a href="https://elachham.com/" target="_blank" rel="noopener noreferrer">
         <img src="https://img.shields.io/badge/Portfolio-Website-blueviolet?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio Website" style="max-width: 100%; height: auto;"></a>
 </div>
 <br>
@@ -36,9 +36,9 @@
 <p dir="auto"><img align="right" src="https://user-images.githubusercontent.com/63050133/156676671-d5b2e362-97d4-4404-9447-dd71ddfea82f.gif" style="max-width: 100%; display: inline-block;">
 
 <ul dir="auto">
-  <li>🏫 I am a <code>Master's Student in Artificial Intelligence & Cloud Computing</code> at the Faculty of Sciences and Technology, Beni Mellal.</li>
-  <li>🔭 I'm currently working on personal projects involving <code>Generative AI, LLMs, and RAG</code> (e.g., SQL Query Assistant, QuizGenius).</li>
-  <li>📫 How to reach me: <strong><a href="mailto:anas.elachham@gmail.com"><code>anas.elachham@gmail.com</code></a></strong></li>
+  <li>🏫 Master's degree in <code>Artificial Intelligence and Digital Computing</code> from the Faculty of Sciences and Technology, Beni Mellal.</li>
+  <li>🔭 At R&amp;S TELECOM, I build candidate sourcing workflows, document-processing applications and telecom monitoring tools using Python, LLMs, Qdrant, Camunda and AWS.</li>
+  <li>📫 How to reach me: <strong><a href="mailto:anass@elachham.com"><code>anass@elachham.com</code></a></strong></li>
   <li>🤓 Always <code>learning new technologies</code> and exploring the latest advances in AI.</li>
   <li>⚡ Fun fact: I'm passionate about leveraging AI to solve real-world problems and build innovative applications!</li>
 </ul>
@@ -53,7 +53,7 @@
         alt="LinkedIn"
         style="max-width: 100%;"></a>
 
-<a href="mailto:anas.elachham@gmail.com" title="Gmail" target="_blank">
+<a href="mailto:anass@elachham.com" title="Email" target="_blank">
     <img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"
         alt="Gmail"
         style="max-width: 100%; height: auto;"></a>
@@ -61,7 +61,7 @@
 <a href="https://github.com/anass1209" target="_blank" title="GitHub" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"
         alt="GitHub" style="max-width: 100%; height: auto;"></a>
-<a href="https://anass1209.github.io/" target="_blank" title="Portfolio" rel="noopener noreferrer">
+<a href="https://elachham.com/" target="_blank" title="Portfolio" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-Website-blueviolet?style=for-the-badge&logo=google-chrome&logoColor=white"
         alt="Portfolio Website" style="max-width: 100%; height: auto;"></a>
 </p>
